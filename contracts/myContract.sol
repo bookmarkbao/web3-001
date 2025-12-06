@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: UNLICENSED
-pragma solidity >=0.8.0 <0.9.0;
+pragma solidity ^0.8.0;
 
 contract Message {
     string myMessage;  // Removed `public` (not needed for storage variables)

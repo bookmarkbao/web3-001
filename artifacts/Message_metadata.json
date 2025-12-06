@@ -60,11 +60,11 @@
 	},
 	"sources": {
 		"contracts/myContract.sol": {
-			"keccak256": "0xaf4910d5505f04c54f7a66566d7fea7486a798edea3ccbd2a027ace596ef6396",
+			"keccak256": "0x3d18b7181575325f988febf290698d6ff891f28a575172e8de8fe1226f3a0d35",
 			"license": "UNLICENSED",
 			"urls": [
-				"bzz-raw://5158203100d4e2abd7ced699507d059700760c78a5bd3254e2cd118f454a0ef8",
-				"dweb:/ipfs/QmVSSM9rBG9L6JFmAoqAraEvWNx2LzQV6aCh2Ke3GVvkrU"
+				"bzz-raw://1136a22b4e7dce7c90a506a4fbcea5b50e664578c8ba61928dbc4747f5b1fd84",
+				"dweb:/ipfs/QmWcH1btpiVBTWEM9js6dnaVCA2KQ4UXHpVdVLJ7G7ctCr"
 			]
 		}
 	},
